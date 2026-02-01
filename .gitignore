@@ -1,0 +1,34 @@
+# Sensitive password manager data - DO NOT COMMIT
+master_password.txt
+passwords_encrypted.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Zone Identifier (Windows)
+*.Zone.Identifier
+mls2_password_manager.py
+mls2_password_manager.py:Zone.Identifier
